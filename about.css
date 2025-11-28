@@ -1,0 +1,178 @@
+/* style.css for Who We Are page */
+
+@import url('https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;700&display=swap');
+
+:root {
+    --bg: #f7efe6;
+    --accent: #c37b5f;
+    --text: #2a2321;
+    --muted: #7d6f6b;
+    --round: 14px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Clash Display', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+.site-header {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    text-align: center;
+}
+.site-header .logo {
+    font-weight: 700;
+    font-size: 28px;
+    letter-spacing: 0.6px;
+    margin-bottom: 10px;
+}
+.site-header nav a {
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 600;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px 40px;
+}
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.1;
+    margin-bottom: 16px;
+}
+.hero p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* ABOUT SECTION */
+.about {
+    background-color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+.about p {
+    max-width: 750px;
+    margin: 0 auto 24px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.6;
+}
+.about .info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 40px;
+}
+.about .info-item {
+    background: #fdf7f0;
+    padding: 20px;
+    border-radius: var(--round);
+    flex: 1 1 200px;
+    max-width: 250px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+.about .info-item h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: var(--accent);
+}
+.about .info-item p {
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.4;
+}
+
+/* TEAM */
+.team {
+    background-color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+.team h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+.team-desc {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.6;
+}
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+}
+.team-member {
+    text-align: center;
+}
+.team-member img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+.team-member h4 {
+    margin: 12px 0 6px;
+    font-size: 16px;
+}
+.team-member .role {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* FOOTER */
+.site-footer {
+    background-color: rgba(235,228,220,0.9);
+    padding: 28px 0;
+    text-align: center;
+}
+.site-footer .footer-nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 13px;
+    color: var(--muted);
+}
+.site-footer .brand {
+    margin-top: 12px;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--text);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero h1 { font-size: 34px; }
+    .about .info { gap: 20px; }
+    .team-grid { gap: 20px; }
+}
+@media (max-width: 480px) {
+    .hero h1 { font-size: 28px; }
+    .about .info { flex-direction: column; }
+}

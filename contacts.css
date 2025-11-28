@@ -1,0 +1,214 @@
+/*
+* Color Palette:
+* #f7f0e7 - Main Background (Light Beige)
+* #e6ddd1 - Footer Background
+* #5d4037 - Dark Brown (Accent/Text)
+* #8b5e3c - Medium Brown (Button)
+* #e0c8b3 - Light Brown (Lines/Dividers)
+*/
+
+/*
+* 1. General Styles and Typography
+*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif; /* REPLACE with your actual site font (e.g., Playfair Display, Montserrat) */
+    background-color: #f7f0e7; 
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+/*
+* 2. HEADER (Imitation)
+*/
+/* header */
+.site-header{
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.03);
+  margin-top: -4px;
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  justify-content:space-between;
+}
+.logo{
+  font-weight:700;
+  letter-spacing:0.6px;
+  font-family: "Clash Display", sans-serif; /* замените при подключении шрифта */
+}
+.nav a{
+  margin: 0 10px;
+  color: var(--muted);
+  text-decoration:none;
+  font-size: 15px;
+  
+}
+.btn.table{
+  background: #371b18;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 22px;
+  text-decoration: none;
+  font-weight:600;
+}
+
+/*
+* 3. Section Headers Style
+*/
+.section-header {
+    text-align: center;
+    padding: 60px 0 30px;
+}
+
+.section-header h2 {
+    font-size: 2.5em;
+    color: #2c2c2c;
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    color: #6a6a6a;
+    font-size: 1.1em;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/*
+* 4. Contact Section Layout
+*/
+.contact-content {
+    display: flex;
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.contact-info, .contact-form-container {
+    flex: 1;
+    padding: 20px;
+}
+
+.contact-info h3 {
+    font-size: 1.5em;
+    color: #5d4037; 
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e0c8b3; /* Divider line matching mockup style */
+    padding-bottom: 10px;
+}
+
+.info-item {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.info-item strong {
+    display: block;
+    color: #2c2c2c;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.info-item a {
+    color: #333;
+    text-decoration: none;
+}
+
+/*
+* 5. Form Styles
+*/
+.contact-form-container {
+    background-color: #fff; 
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); /* Light shadow like the menu cards */
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #5d4037;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #fcfcfc;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    border-color: #c99e7d; 
+    outline: none;
+}
+
+.submit-button {
+    background-color: #8b5e3c; 
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #5d4037;
+}
+
+/*
+* 6. Footer Style
+*/
+.footer {
+    background-color: #e6ddd1; 
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.social-icons a {
+    margin: 0 15px;
+    color: #5d4037;
+    font-size: 1.5em;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #8b5e3c;
+}
+
+.footer p {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #6a6a6a;
+}
+
+/*
+* 7. Media Queries for Responsiveness
+*/
+@media (max-width: 768px) {
+    .contact-content {
+        flex-direction: column;
+    }
+    .container {
+        width: 90%;
+    }
+}
